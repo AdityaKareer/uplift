@@ -1,0 +1,331 @@
+{
+  "slug": "andheri-west",
+  "name": "Andheri West",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "country": "IN",
+  "updated_at": "2026-12-08",
+  "summary": "A mature western-suburb market where listed prices sit well above registered deal rates, with several metro and coastal road projects still under construction nearby.",
+  "headline": {
+    "asking_psf": {
+      "value": 40059,
+      "period": "Mar 2026",
+      "source_id": "sy-locality"
+    },
+    "registered_psf": {
+      "value": 26600,
+      "period": "Apr 2025 to Mar 2026",
+      "source_id": "sy-locality"
+    },
+    "registered_deals": {
+      "value": 2551,
+      "period": "Apr 2025 to Mar 2026",
+      "source_id": "sy-locality"
+    },
+    "registered_value_cr": {
+      "value": 6157,
+      "period": "Apr 2025 to Mar 2026",
+      "source_id": "sy-locality"
+    },
+    "ready_reckoner": {
+      "low_per_sqm": 126160,
+      "high_per_sqm": 297520,
+      "change_pct": 0,
+      "fiscal_year": "2026-27",
+      "source_id": "khoj-rr"
+    },
+    "rental_yield": {
+      "low_pct": 2.5,
+      "high_pct": 3.5,
+      "period": "Jun 2026",
+      "source_id": "adani-yield"
+    }
+  },
+  "micromarkets": [
+    {
+      "name": "Juhu",
+      "asking_psf": 61323,
+      "yoy_pct": 4.0,
+      "source_id": "sy-locality"
+    },
+    {
+      "name": "Gulmohar Road",
+      "asking_psf": 57885,
+      "yoy_pct": 1.6,
+      "source_id": "sy-locality"
+    },
+    {
+      "name": "Versova",
+      "asking_psf": 45729,
+      "yoy_pct": 10.0,
+      "source_id": "sy-locality"
+    },
+    {
+      "name": "Lokhandwala Complex",
+      "asking_psf": 35222,
+      "yoy_pct": -1.8,
+      "source_id": "sy-locality"
+    },
+    {
+      "name": "Veera Desai Road",
+      "asking_psf": 33762,
+      "yoy_pct": null,
+      "source_id": "sy-locality"
+    },
+    {
+      "name": "Amboli",
+      "asking_psf": 33720,
+      "yoy_pct": -11.9,
+      "source_id": "sy-locality"
+    },
+    {
+      "name": "Yari Road",
+      "asking_psf": 32725,
+      "yoy_pct": null,
+      "source_id": "sy-locality"
+    },
+    {
+      "name": "Oshiwara",
+      "asking_psf": 31885,
+      "yoy_pct": 10.0,
+      "source_id": "sy-locality"
+    }
+  ],
+  "price_trend": [
+    {
+      "period": "2025-03",
+      "asking_psf": 37975,
+      "source_id": "sy-locality"
+    },
+    {
+      "period": "2025-09",
+      "asking_psf": 38359,
+      "source_id": "sy-locality"
+    },
+    {
+      "period": "2025-12",
+      "asking_psf": 40279,
+      "source_id": "sy-locality"
+    },
+    {
+      "period": "2026-03",
+      "asking_psf": 40000,
+      "source_id": "sy-locality"
+    },
+    {
+      "period": "2026-06",
+      "asking_psf": 41350,
+      "source_id": "sy-locality"
+    }
+  ],
+  "long_run": [
+    {
+      "year": 2021,
+      "avg_psf": 24500,
+      "source_id": "dlf-hexahome"
+    },
+    {
+      "year": 2022,
+      "avg_psf": 27500,
+      "source_id": "dlf-hexahome"
+    },
+    {
+      "year": 2023,
+      "avg_psf": 31000,
+      "source_id": "dlf-hexahome"
+    },
+    {
+      "year": 2024,
+      "avg_psf": 34500,
+      "source_id": "dlf-hexahome"
+    },
+    {
+      "year": 2026,
+      "avg_psf": 37700,
+      "source_id": "dlf-hexahome"
+    }
+  ],
+  "alt_views": [
+    {
+      "label": "Listed-price change over 1 year",
+      "value_pct": -5.33,
+      "source_id": "housing-trend"
+    }
+  ],
+  "signals": [
+    {
+      "id": "metro-6",
+      "name": "Metro Line 6 (Pink)",
+      "type": "Metro",
+      "status": "Under construction",
+      "timeline": "Targeted H2 2026; opening not confirmed as of 8 Dec 2026",
+      "detail": "15.31 km, 13 stations, Swami Samarth Nagar (Lokhandwala) to Vikhroli; east-west link to Powai and SEEPZ.",
+      "source_id": "fpj-metro6"
+    },
+    {
+      "id": "metro-2b",
+      "name": "Metro Line 2B: DN Nagar to Saraswat Nagar",
+      "type": "Metro",
+      "status": "Under construction",
+      "timeline": "Next opening targeted 31 Mar 2027",
+      "detail": "7.53 km stretch from DN Nagar (Andheri West) via Juhu to Khar; eastern sections to Chembur already run.",
+      "source_id": "sy-metro2b"
+    },
+    {
+      "id": "vbsl",
+      "name": "Versova-Bandra Sea Link",
+      "type": "Road",
+      "status": "Under construction",
+      "timeline": "Deadline extended to May 2028 (was Dec 2026)",
+      "detail": "17.17 km sea link from Versova to the Bandra end of the Bandra-Worli Sea Link.",
+      "source_id": "rustomjee-vbsl"
+    },
+    {
+      "id": "coastal-north",
+      "name": "Coastal Road North (Versova to Bhayandar)",
+      "type": "Road",
+      "status": "Under construction",
+      "timeline": "Target Dec 2028; DP-2034 changes approved Jun 2026",
+      "detail": "Signal-free coastal corridor running north from the Versova interchange.",
+      "source_id": "pnt-coastal"
+    },
+    {
+      "id": "metro-1-2a",
+      "name": "Metro Lines 1 and 2A",
+      "type": "Metro",
+      "status": "Operational",
+      "timeline": "Running",
+      "detail": "Versova-Ghatkopar (Line 1) and Dahisar-DN Nagar (Line 2A), with an interchange at DN Nagar.",
+      "source_id": "fpj-metro2b"
+    },
+    {
+      "id": "gokhale",
+      "name": "Gokhale Bridge",
+      "type": "Road",
+      "status": "Operational",
+      "timeline": "Fully reopened 11 May 2025",
+      "detail": "Rebuilt east-west link between Andheri East and SV Road, Andheri West.",
+      "source_id": "pt-gokhale"
+    },
+    {
+      "id": "lokhandwala-redev",
+      "name": "Lokhandwala redevelopment wave",
+      "type": "Redevelopment",
+      "status": "Active",
+      "timeline": "Second wave under way in 2026",
+      "detail": "Kalpataru, Rustomjee, Mahindra Lifespaces, Puravankara and Ajmera; societies negotiating 35% to 110% extra area.",
+      "source_id": "ssmb-lokhandwala"
+    },
+    {
+      "id": "mahalakshmi-chs",
+      "name": "Shree Mahalakshmi CHS redevelopment",
+      "type": "Redevelopment",
+      "status": "Announced",
+      "timeline": "Signed Mar 2026",
+      "detail": "Kalpataru, about 3 acres off Veera Desai Road, estimated Rs 1,400 crore gross development value.",
+      "source_id": "fpj-kalpataru"
+    },
+    {
+      "id": "dlf-westpark",
+      "name": "DLF The Westpark",
+      "type": "New launch",
+      "status": "Under construction",
+      "timeline": "Further phases launching 2026",
+      "detail": "10-acre project on New Link Road; DLF's return to Mumbai.",
+      "source_id": "rnm-dlf"
+    }
+  ],
+  "checklist": [
+    "Check the building's MahaRERA registration (new projects) or the society's redevelopment agreement and timelines (old buildings).",
+    "Compare the asking price with recent registered deals in the same building, not the area average.",
+    "Confirm carpet area in writing; listings mix carpet and built-up area.",
+    "For metro or sea-link upside, check how far the flat is from the nearest station or connector on the official route map.",
+    "Ask about flooding in the monsoon, especially in low-lying parts of Lokhandwala and Oshiwara."
+  ],
+  "sources": [
+    {
+      "id": "sy-locality",
+      "name": "Square Yards: Andheri West property rates",
+      "url": "https://www.squareyards.com/property-rates/andheri-west-mumbai",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "khoj-rr",
+      "name": "KhojMaster: Ready reckoner rates 2026-27, Bandra West to Andheri West (from IGR eASR)",
+      "url": "https://www.khojmaster.com/blogs/32/ready-reckoner-rates-2026-27-bandra-west-to-andheri-west-official-sub-zone-list",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "adani-yield",
+      "name": "Adani Realty: Andheri West rental yield",
+      "url": null,
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "dlf-hexahome",
+      "name": "DLF: Andheri West property price trends (citing HexaHome)",
+      "url": "https://www.dlf.in/homes/blogs/andheri-west-property-price-trends",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "housing-trend",
+      "name": "Housing.com: Andheri West price trends",
+      "url": null,
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "fpj-metro6",
+      "name": "Free Press Journal: Metro 6 to open without Kanjurmarg depot (21 Jan 2026)",
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-metro-6-progress-update-mmrda-to-open-pink-line-without-kanjurmarg-depot-will-use-elevated-pit-lines-instead",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "sy-metro2b",
+      "name": "Square Yards: Mumbai Metro Line 2B route and status",
+      "url": "https://www.squareyards.com/blog/mumbai-metro-line-2b-route-stations-real-estate-impact",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "rustomjee-vbsl",
+      "name": "Rustomjee: Versova-Bandra Sea Link status (25 Nov 2026)",
+      "url": "https://www.rustomjee.com/blog/how-the-versova-bandra-sea-link-will-help-residents-of-versova/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "pnt-coastal",
+      "name": "PropNewsTime: Coastal Road northern arm by end-2028 (16 Jun 2026)",
+      "url": "https://propnewstime.com/latestnewsstories/MzE3Mzc=/mumbai-coastal-road-s-northern-arm-likely-by-end-2028-says-shri-devendra-fadnavis-after-project-review",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "fpj-metro2b",
+      "name": "Free Press Journal: Metro 2B progress update",
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-metro-2b-progress-update-phase-1-connecting-mandale-to-chemburs-diamond-garden-set-for-december-launch-phase-2-by-mid-2026",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "pt-gokhale",
+      "name": "Projects Today: Gokhale Bridge fully operational (12 May 2025)",
+      "url": "https://www.projectstoday.com/News/Gokhale-Bridge-becomes-fully-operational-in-Andheri-Mumbai",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "ssmb-lokhandwala",
+      "name": "SSMB: Lokhandwala Complex enters redevelopment phase (4 Mar 2026)",
+      "url": "https://ssmb.in/?p=27646",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "fpj-kalpataru",
+      "name": "Free Press Journal: Kalpataru to redevelop Shree Mahalakshmi CHS (14 Mar 2026)",
+      "url": "https://www.freepressjournal.in/business/kalpataru-limited-to-lead-1400-cr-redevelopment-of-shree-mahalakshmi-chs-in-andheri-west",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "rnm-dlf",
+      "name": "Realtynmore: DLF upcoming phases at The Westpark (11 Jun 2026)",
+      "url": "https://realtynmore.com/dlf-to-deepen-mumbai-residential-the-westpark/",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

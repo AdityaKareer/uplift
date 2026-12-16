@@ -1,0 +1,30 @@
+# The site pre-renders its pages from the API while building, so start the API first:
+#   docker compose up -d --build backend
+#   docker compose up --build frontend
+# Site: http://localhost:3000   API docs: http://localhost:8000/docs
+services:
+  backend:
+    build: ./backend
+    ports: ["8000:8000"]
+    environment:
+      UPLIFT_CORS_ORIGINS: http://localhost:3000
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')"]
+      interval: 5s
+      retries: 10
+
+  frontend:
+    build:
+      context: ./frontend
+      network: host
+      args:
+        # During the image build the API is reached on the host's published port.
+        UPLIFT_API_URL: http://localhost:8000
+        NEXT_PUBLIC_SITE_URL: http://localhost:3000
+    ports: ["3000:3000"]
+    environment:
+      UPLIFT_API_URL: http://backend:8000
+      NEXT_PUBLIC_SITE_URL: http://localhost:3000
+    depends_on:
+      backend:
+        condition: service_healthy
